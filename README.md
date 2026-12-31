@@ -8,6 +8,7 @@ A browser-based study aid: pick a failure and see what the cockpit shows (master
 - **Mystery:** a random hidden failure to identify.
 - **Phases:** ground, hotel mode, engine start, take-off, cruise, approach. Icing on or off.
 - **Keys:** arrows move between panels, Space zooms in, Shift zooms out, 0 whole cockpit, L locate what is lit, F failure list, T T-FORDEC.
+- **Touch:** drag with one finger, spread or pinch two fingers to zoom, tap to press.
 
 Gauge values, timings, speeds and some knock-on alerts are estimates. Resets do not clear a fault.
 
