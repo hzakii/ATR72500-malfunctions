@@ -7,7 +7,7 @@ A browser-based study aid: pick a failure and see what the cockpit shows (master
 - **Failures:** 179, by system. The Syllabus filter shows the 56 marked as syllabus items.
 - **Mystery:** a random hidden failure to identify.
 - **Phases:** ground, hotel mode, engine start, take-off, cruise, approach. Icing on or off.
-- **Keys:** up and down arrows zoom, left and right arrows change panel, 0 whole cockpit, L locate what is lit, F failure list, T T-FORDEC.
+- **Keys:** arrows move between panels, Space zooms in, Shift zooms out, 0 whole cockpit, L locate what is lit, F failure list, T T-FORDEC.
 
 Gauge values, timings, speeds and some knock-on alerts are estimates. Resets do not clear a fault.
 
